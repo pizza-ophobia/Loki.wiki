@@ -1,10 +1,9 @@
-**Introduction**
-**Equipements**
+**# Equipements**
 1. Weather Station - consist of Solar Power Manager 5V, rechargeable battery, solar panel, 3D-printed shell
 2. ESP32C3-DevKitM
 3. Thingy52
 
-**KPIs**
+**# KPIs**
 
 1. 
 
@@ -14,4 +13,4 @@
 
 4. 
 
-5. **Web dashboard viewer**
+5. **## Web dashboard viewer**
