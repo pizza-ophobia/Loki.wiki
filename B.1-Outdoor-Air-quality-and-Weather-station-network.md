@@ -2,12 +2,6 @@
 
 This project involves establishing the air quality monitoring system by creating a network of at least 2 sensors using microcontrollers such as Thingy:52, ESP32, STM32 Discovery, and SEN54. They will implement Bluetooth Mesh connectivity for seamless communication between the monitoring stations and a base node. Additionally, a real-time updated web-based dashboard viewer for visualizing and analyzing the collected air quality data. The project aims to enhance air quality monitoring capabilities and provide valuable insights into outdoor air quality conditions.
 
-**Equipements**
-1. Weather Stations - consist of Solar Power Manager 5V, rechargeable battery, solar panel, 3D-printed shell
-2. ESP32C3-DevKitM
-3. Thingy52
-4. B-L475E-IOT
-
 **Key performance indicators (KPIs)**
 
 1. **Air Quality Monitoring Sensors**
