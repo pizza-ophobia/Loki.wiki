@@ -28,6 +28,3 @@ This project involves establishing the air quality monitoring system by creating
    A real-time updated web-based dashboard for viewing air quality data must be implemented, which provides a user-friendly interface to visualize and 
    analyze the air quality information.
 
-**Team Members**
-1. Haoming Shi - 46055400
-2. Yongkang Sun - 45738050
