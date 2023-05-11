@@ -1,5 +1,4 @@
-Block Diagram
+**Block Diagram**
 
-
-Message Protocol Diagram
+**Message Protocol Diagram**
 
