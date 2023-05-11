@@ -1,6 +1,6 @@
 1. **Air Quality Monitoring Sensors**
 
-   This task involves monitoring indoor air quality by obtaining temperature and humidity sensor readings from the Thingy:52.
+   This task involves monitoring indoor air quality by obtaining temperature, humidity, carbon dioxide (CO2) levels, and volatile organic compounds (VOCs).sensor readings from the Thingy:52.
 
 2. **Network of Air Quality Monitoring Stations**
 
