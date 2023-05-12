@@ -15,13 +15,13 @@
    The 2 weather stations should be able to establish a connection using bluetooth to exchange raw data from sensors with each other and ensure reliable 
    data transmission.
 
-3. **Base Node Connectivity**
+3. **Stability of Base Node Connectivity**
 
-   This KPI measures the connectivity between weather stations and base node.  
+   This KPI measures the connection stability between weather stations and base node.  
    There must be a base node (e.g. ESP32 connected to PC) which should be used to request air quality sensor data from 2 weather station. The base node 
    should use Bluetooth Mesh technology to establish communication with all the weather stations.
 
-4. **Power Consumption**
+4. **Power Consumption Level**
 
    This KPI measures the energy efficiency of the weather station.  
    The weather station should be able to run with minimum power consumption. It should be able to run on the given solar panel without charging the 
