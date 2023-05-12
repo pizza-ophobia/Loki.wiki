@@ -15,7 +15,7 @@
 
 3. **Base Node Connectivity**
 
-   There must be a base node (e.g. a desktop) which should be used to request air quality sensor data from 2 weather station. The base node should use  
+   There must be a base node (e.g. a desktop) which should be used to request air quality sensor data from 2 weather station. The base node should use 
    Bluetooth Mesh technology to establish communication with all the weather stations.
 
 4. **Data Transmission and Storage**
