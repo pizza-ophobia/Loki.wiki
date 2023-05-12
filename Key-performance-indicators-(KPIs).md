@@ -6,12 +6,12 @@
        2. Temperature, Humidity  
        3. Carbon dioxide (CO2) levels, Volatile Organic Compounds (VOCs).   
    All sensor values should be the processed values produced by the sensor libraries. The sampling time should be configurable and should range from 
-   2s to 5 minutes. The sensor values must have an accuracy of 2 decimal places if possible.
+   2s to 5 minutes. The sensor values must have an accuracy of 2 decimal places if possible. 
 
 2. **Weather Station Network Connectivity**
 
-   Set up a network of at least 2 air quality monitoring stations which are able to receive raw data from sensors and ensure reliable data transmission 
-   and communication between the stations.
+   The 2 weather stations should be able to establish a connection using bluetooth to exchange raw data from sensors with each other and ensure reliable 
+   data transmission.
 
 3. **Bluetooth Mesh Connectivity**
 
