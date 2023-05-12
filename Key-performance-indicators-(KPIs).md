@@ -1,6 +1,6 @@
 1. **Air Quality Monitoring Sensors Accuarcy**
 
-   Build 2 weather stations using Thingy: 52. The weather stations should interfact and report following air quality values using onboard sensors  
+   Build 2 weather stations using Thingy: 52. The weather stations should interfact and report following air quality values using onboard sensors 
    LPS22HB, HTS221, CCS811 devices:  
        1. Pressure  
        2. Temperature, Humidity  
