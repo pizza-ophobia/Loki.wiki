@@ -9,9 +9,9 @@
    All sensor values should be the processed values produced by the sensor libraries. The sampling time should be configurable and should range from 
    2s to 5 minutes. The sensor values must have an accuracy of 2 decimal places if possible. 
 
-2. **Weather Station Network Connectivity**
+2. **Stability of Weather Station Connecticvity**
 
-   This KPI measures the connectivity between each weather station.  
+   This KPI measures the connection stability between each weather station.  
    The 2 weather stations should be able to establish a connection using bluetooth to exchange raw data from sensors with each other and ensure reliable 
    data transmission.
 
