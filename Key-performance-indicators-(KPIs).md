@@ -1,5 +1,6 @@
 1. **Air Quality Monitoring Sensors Accuarcy**
 
+   This KPI measures the output accuracy of weather stations.  
    Build 2 weather stations using Thingy: 52. The weather stations should interfact and report following air quality values using onboard sensors 
    LPS22HB, HTS221, CCS811 devices:  
        1. Pressure   
@@ -10,21 +11,25 @@
 
 2. **Weather Station Network Connectivity**
 
+   This KPI measures the connectivity between each weather station.  
    The 2 weather stations should be able to establish a connection using bluetooth to exchange raw data from sensors with each other and ensure reliable 
    data transmission.
 
 3. **Base Node Connectivity**
 
-   There must be a base node (e.g. a desktop) which should be used to request air quality sensor data from 2 weather station. The base node should use 
-   Bluetooth Mesh technology to establish communication with all the weather stations.
+   This KPI measures the connectivity between weather stations and base node.  
+   There must be a base node (e.g. ESP32 connected to PC) which should be used to request air quality sensor data from 2 weather station. The base node 
+   should use Bluetooth Mesh technology to establish communication with all the weather stations.
 
-4. **Data Transmission and Storage**
+4. **Power Consumption**
 
-   This task involves establishing a reliable data transmission mechanism between the monitoring stations and a central data storage location, and 
-   validate the data transmission process to ensure accurate and timely data transfer from the monitoring stations to the central storage location.
+   This KPI measures the energy efficiency of the weather station.  
+   The weather station should be able to run with minimum power consumption. It should be able to run on the given solar panel without charging the 
+   Thingy: 52 board (e.g. does not need extra charge to Thingy:52).
 
 5. **Able to Upload and View Data Using Online Dashboard**
 
-   A real-time updated web-based dashboard for viewing air quality data must be implemented, which provides a user-friendly interface to visualize and 
-   analyze the air quality information.
+   This KPI measures the functionaility of user interface.  
+   A real-time updated web-based dashboard (e.g. tagio) for viewing air quality data must be implemented, which provides a user-friendly interface to 
+   visualize and analyze the air quality information. The air quality sensor values should be uploaded to the online dashboard in a reasonable frequency.
 
