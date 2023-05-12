@@ -2,8 +2,7 @@
 
    Build 2 weather stations using Thingy: 52. The weather stations should interfact and report following air quality values using onboard sensors 
    LPS22HB, HTS221, CCS811 devices:  
-       1. 
-       1. Pressure1.   
+       1. Pressure   
        2. Temperature, Humidity  
        3. Carbon dioxide (CO2) levels, Volatile Organic Compounds (VOCs).   
    All sensor values should be the processed values produced by the sensor libraries. The sampling time should be configurable and should range from 
@@ -14,10 +13,10 @@
    The 2 weather stations should be able to establish a connection using bluetooth to exchange raw data from sensors with each other and ensure reliable 
    data transmission.
 
-3. **Bluetooth Mesh Connectivity**
+3. **Base Node Connectivity**
 
-   Set up the necessary infrastructure and protocols for Bluetooth Mesh technology to establish communication between the monitoring stations and a base 
-   node.
+   There must be a base node (e.g. a desktop) which should be used to request air quality sensor data from 2 weather station. The base node should use  
+   Bluetooth Mesh technology to establish communication with all the weather stations.
 
 4. **Data Transmission and Storage**
 
