@@ -1,6 +1,6 @@
 1. **Air Quality Monitoring Sensors Accuarcy**
 
-   The weather stations should interfact and report following air quality values using Thingy: 52 onboard sensors LPS22HB, HTS221, CCS811 devices:
+   The weather stations should interfact and report following air quality values using Thingy: 52 onboard sensors LPS22HB, HTS221, CCS811 devices:  
        1. Pressure ()
        2. Temperature, Humidity
        3. Carbon dioxide (CO2) levels, Volatile Organic Compounds (VOCs).
