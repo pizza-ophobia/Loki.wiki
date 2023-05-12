@@ -1,6 +1,11 @@
-1. **Air Quality Monitoring Sensors**
+1. **Air Quality Monitoring Sensors Accuarcy**
 
-   This task involves monitoring indoor air quality by obtaining temperature, humidity, carbon dioxide (CO2) levels, and volatile organic compounds (VOCs).sensor readings from the Thingy:52.
+   The weather stations should interfact and report following air quality values using Thingy: 52 onboard sensors LPS22HB, HTS221, CCS811 devices:
+       1. Pressure ()
+       2. Temperature, Humidity
+       3. Carbon dioxide (CO2) levels, Volatile Organic Compounds (VOCs).
+   All sensor values should be the processed values produced by the sensor libraries. The sampling time should be configurable and should range from 
+   2s to 5 minutes.
 
 2. **Network of Air Quality Monitoring Stations**
 
