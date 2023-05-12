@@ -27,7 +27,7 @@
    The weather station should be able to run with minimum power consumption. It should be able to run on the given solar panel without charging the 
    Thingy: 52 board (e.g. does not need extra charge to Thingy:52).
 
-5. **Able to Upload and View Data Using Online Dashboard**
+5. **Consistancy of Web Dashboard**
 
    This KPI measures the functionaility of user interface.  
    A real-time updated web-based dashboard (e.g. tagio) for viewing air quality data must be implemented, which provides a user-friendly interface to 
