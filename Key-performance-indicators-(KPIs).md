@@ -2,7 +2,8 @@
 
    Build 2 weather stations using Thingy: 52. The weather stations should interfact and report following air quality values using onboard sensors 
    LPS22HB, HTS221, CCS811 devices:  
-       1. Pressure  
+   1. 
+       1. Pressure1.   
        2. Temperature, Humidity  
        3. Carbon dioxide (CO2) levels, Volatile Organic Compounds (VOCs).   
    All sensor values should be the processed values produced by the sensor libraries. The sampling time should be configurable and should range from 
