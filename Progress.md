@@ -7,3 +7,5 @@
 22/05/2023 - Mesh network structure setup
 
 25/05/2023 - The mesh network is able to add two weather stations and the base node to the network automatically. Thingy52 light up the red led when the connection is successful. 
+
+25/05/2023 - Poster completed. 
