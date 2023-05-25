@@ -32,4 +32,4 @@
    This KPI measures the functionaility of user interface.  
    A real-time updated web-based dashboard (e.g. tagio) for viewing air quality data must be implemented, which provides a user-friendly interface to 
    visualize and analyze the air quality information. The air quality sensor values should be uploaded to the online dashboard in a reasonable frequency.
-
+   The web dashboard should update every second. 
