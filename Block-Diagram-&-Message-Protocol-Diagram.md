@@ -3,4 +3,4 @@
 
 
 **Message Protocol Diagram**
-![](https://github.com/pizza-ophobia/Loki/blob/main/Wiki%20Images/Message%20Protocol%20Diagram.png?raw=true)
+
