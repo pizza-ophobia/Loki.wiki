@@ -12,13 +12,12 @@
 2. **Weather Station Functionality**
 
    This KPI measures the connection stability between each weather station.  
-   The entire system should be designed to operate effectively with a variable number of weather stations, specifically accommodating a range from zero to two stations.
+   The system should be designed to operate with a variable number of weather stations, specifically accommodating zero to two stations.
 
-3. **Stability of Base Node Connectivity**
+3. **Mesh Network Connectivity**
 
    This KPI measures the connection stability between weather stations and base node.  
-   There must be a base node (e.g. ESP32 connected to PC) which should be used to request air quality sensor data from 2 weather station. The base node 
-   should use Bluetooth Mesh technology to establish communication with all the weather stations.
+   Two weather stations and one base node should be able to automatically connect to the mesh station. The base node is able to read sensor data through the mesh network. 
 
 4. **Power Consumption Level**
 
