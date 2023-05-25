@@ -11,12 +11,10 @@
 
 2. **Weather Station Functionality**
 
-   This KPI measures the connection stability between each weather station.  
    The system should be designed to operate with a variable number of weather stations, specifically accommodating zero to two stations.
 
 3. **Mesh Network Connectivity**
 
-   This KPI measures the connection stability between weather stations and base node.  
    Two weather stations and one base node should be able to automatically connect to the mesh station. The base node is able to read sensor data through the mesh network. 
 
 4. **Power Consumption Level**
@@ -27,7 +25,6 @@
 
 5. **Consistancy of Web Dashboard**
 
-   This KPI measures the functionaility of user interface.  
    A real-time updated web-based dashboard (e.g. tagio) for viewing air quality data must be implemented, which provides a user-friendly interface to 
    visualize and analyze the air quality information. The air quality sensor values should be uploaded to the online dashboard in a reasonable frequency.
    The web dashboard should update every second. 
